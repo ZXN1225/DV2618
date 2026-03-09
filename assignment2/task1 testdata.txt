@@ -1,0 +1,55 @@
+n_population = 100     mutation_rate = 0.3                                                                                            
+[5383,                                                                                                                                            
+ 537.4962394694944,
+ array([['Bucharest', 'Barcelona', 'Berlin', 'Milan', 'Munich',
+         'Budapest', 'Prague', 'Moscow', 'Warsaw', 'Brussels', 'London',
+         'Rome', 'Sofia', 'Birmingham', 'Paris', 'Amsterdam', 'Istanbul',
+         'Kyiv', 'Vienna', 'Minsk']], dtype='<U10')]
+
+n_population = 50     mutation_rate = 0.3
+[4585,
+ 547.0721564559716,
+ array([['Prague', 'Amsterdam', 'Sofia', 'Berlin', 'Istanbul', 'Vienna',
+         'Minsk', 'Munich', 'Rome', 'Milan', 'Moscow', 'Brussels',
+         'Birmingham', 'Paris', 'Barcelona', 'London', 'Budapest',
+         'Warsaw', 'Kyiv', 'Bucharest']], dtype='<U10')]
+
+n_population = 20     mutation_rate = 0.3
+[2292,
+ 628.1585901932597,
+ array([['Brussels', 'Kyiv', 'Minsk', 'Warsaw', 'Berlin', 'Moscow',
+         'Vienna', 'Paris', 'Milan', 'London', 'Barcelona', 'Budapest',
+         'Birmingham', 'Bucharest', 'Amsterdam', 'Istanbul', 'Rome',
+         'Munich', 'Sofia', 'Prague']], dtype='<U10')]
+
+n_population = 10     mutation_rate = 0.3
+[791,
+ 595.4915110329811,
+ array([['Amsterdam', 'Minsk', 'Bucharest', 'Warsaw', 'Barcelona',
+         'Birmingham', 'Milan', 'Berlin', 'Moscow', 'Brussels', 'Munich',
+         'Vienna', 'Budapest', 'Rome', 'Sofia', 'Prague', 'Paris',
+         'Istanbul', 'Kyiv', 'London']], dtype='<U10')]
+
+ n_population = 50     mutation_rate = 0.9
+[4212,
+ 584.3116537418551,
+ array([['Kyiv', 'Milan', 'London', 'Vienna', 'Minsk', 'Munich',
+         'Barcelona', 'Amsterdam', 'Rome', 'Bucharest', 'Budapest',
+         'Brussels', 'Birmingham', 'Berlin', 'Moscow', 'Prague',
+         'Istanbul', 'Sofia', 'Paris', 'Warsaw']], dtype='<U10')]
+
+ n_population = 50     mutation_rate = 0.6
+[686,
+ 505.88211842253526,
+ array([['Barcelona', 'Vienna', 'Milan', 'Moscow', 'Kyiv', 'London',
+         'Amsterdam', 'Birmingham', 'Berlin', 'Paris', 'Budapest',
+         'Sofia', 'Bucharest', 'Prague', 'Rome', 'Minsk', 'Munich',
+         'Warsaw', 'Brussels', 'Istanbul']], dtype='<U10')]
+
+ n_population = 50     mutation_rate = 0.1
+[8356,
+ 605.2996890574483,
+ array([['Prague', 'Berlin', 'Kyiv', 'London', 'Sofia', 'Brussels',
+         'Barcelona', 'Vienna', 'Milan', 'Amsterdam', 'Bucharest',
+         'Warsaw', 'Moscow', 'Budapest', 'Minsk', 'Rome', 'Istanbul',
+         'Paris', 'Birmingham', 'Munich']], dtype='<U10')]
